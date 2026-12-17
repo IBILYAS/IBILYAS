@@ -20,18 +20,14 @@ I build modern applications end to end: responsive React and Vue interfaces, rel
 React | Vue.js | JavaScript | TypeScript | HTML5 | CSS3 | Tailwind CSS
 
 **Backend**  
-Laravel | PHP | Node.js | Express | REST APIs | ASP.NET Core
+Laravel | PHP | Node.js | ASP.NET Core
 
 **Data & tools**  
 PostgreSQL | Supabase | Prisma | Git | GitHub | Vercel | n8n
 
 ## Selected work
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [Student Clubs Management System](https://ielyes.vercel.app/projects/student-clubs-management) | Platform for clubs, events, registration, attendance, and participant workflows | Laravel, PHP, Vue.js |
-| [Al-Mansour Legal Platform](https://ielyes.vercel.app/projects/law-firm-website) | Consultation booking, request tracking, and staff administration | Node.js, Express, Supabase |
-| [Bilingual React Portfolio](https://ielyes.vercel.app/projects/bilingual-react-portfolio) | Arabic/English portfolio with RTL support and interactive visuals | React, Vite, Three.js |
+
 
 ## What I'm working on
 
